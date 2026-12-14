@@ -19,6 +19,3 @@ To get started, open JupyterLab and locate the notebook included in the project.
 
 
 The notebook, dataset, and data guide are all located in the same project folder.
-
-2026
-...

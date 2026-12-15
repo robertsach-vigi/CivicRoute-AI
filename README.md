@@ -27,9 +27,5 @@ The notebook, dataset, and data guide are all located in the same project folder
 
 
 
-\## Model limitations
-
-
-
-The model correctly classified 28 out of 90 test cases.
+Signed by Robert Sach
 
